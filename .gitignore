@@ -1,0 +1,15 @@
+# Build artifacts
+*.o
+forgedb
+forgedb_test
+
+# Test database directories
+test_db_*
+forgedb_data/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
